@@ -142,7 +142,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                           ),
                         ),
 
-                        const SizedBox(height: 105),
+                        const SizedBox(height: 135),
 
                         // Animated Description
                         AnimatedSwitcher(
